@@ -8,5 +8,5 @@ Each lab includes:
 - Screenshots
 - Key AWS concepts
 - Real-world use cases
-- AWS Certified Developer Associate exam tips
+- AWS Certified Developer Associate/ AWS Certified Solutions Architect Associate exam tips
 - Possible improvements
