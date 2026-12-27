@@ -36,7 +36,7 @@ The new volume was configured with the following settings:
 
 The volume was created in the same Availability Zone as the target EC2 instance and attached to the `New_App` instance using `/dev/sdf`.
 
-![EBS volume architecture](images/ebsdiagrama.png)
+![EBS volume architecture](images/EBSdiagram.png)
 
 ![Initial EBS volumes](images/volumesiniciais.png)
 
@@ -107,9 +107,9 @@ lsblk
 df -h
 ```
 
-![Volume size increased to 50 GiB](images/gbiem30.png)
+![Volume size increased to 50 GiB](images/GbiEm30.png)
 
-![Expanded volume capacity](images/gibem50.png)
+![Expanded volume capacity](images/GiBEm50.png)
 
 ![File system expansion in the terminal](images/ExpandindoVolumeTerminal.png)
 
@@ -129,7 +129,7 @@ This demonstrated how gp3 volumes allow IOPS and throughput to be provisioned in
 
 ![AppLogs volume configuration](images/applogs.png)
 
-![IOPS configuration](images/applosIOPS.png)
+![IOPS configuration](images/applogsIOPS.png)
 
 ## 5. Creating an EBS Snapshot
 
