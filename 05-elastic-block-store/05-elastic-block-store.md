@@ -127,7 +127,7 @@ Its configuration was changed from gp2 to gp3, with the following performance se
 
 This demonstrated how gp3 volumes allow IOPS and throughput to be provisioned independently of volume size.
 
-![AppLogs volume configuration](images/Applogs.png)
+![AppLogs volume configuration](images/AppLogs.png)
 
 ![IOPS configuration](images/ApplogsIOPS.png)
 
