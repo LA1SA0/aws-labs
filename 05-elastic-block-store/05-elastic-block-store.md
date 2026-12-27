@@ -36,11 +36,11 @@ The new volume was configured with the following settings:
 
 The volume was created in the same Availability Zone as the target EC2 instance and attached to the `New_App` instance using `/dev/sdf`.
 
-![EBS volume architecture](images/EBSdiagram.png)
+![EBS volume architecture](images/EBSDiagram.png)
 
-![Initial EBS volumes](images/volumesiniciais.png)
+![Initial EBS volumes](images/VolumesIniciais.png)
 
-![New EBS volume created](images/volumecriado.png)
+![New EBS volume created](images/VolumeCriado.png)
 
 ## 2. Configuring the File System
 
@@ -84,9 +84,9 @@ Storage information was checked with:
 df -h
 ```
 
-![Linux terminal commands](images/comandos1.png)
+![Linux terminal commands](images/Comandos1.png)
 
-![Additional terminal commands](images/comandos2.png)
+![Additional terminal commands](images/Comandos2.png)
 
 ## 3. Increasing EBS Volume Capacity
 
@@ -127,9 +127,9 @@ Its configuration was changed from gp2 to gp3, with the following performance se
 
 This demonstrated how gp3 volumes allow IOPS and throughput to be provisioned independently of volume size.
 
-![AppLogs volume configuration](images/applogs.png)
+![AppLogs volume configuration](images/Applogs.png)
 
-![IOPS configuration](images/applogsIOPS.png)
+![IOPS configuration](images/ApplogsIOPS.png)
 
 ## 5. Creating an EBS Snapshot
 
@@ -168,7 +168,7 @@ sudo resize2fs /dev/nvme2n1
 ls -l /mnt/data-store2/
 ```
 
-![Snapshot restoration verification](images/Verificandorestauraçãoterminal.png)
+![Snapshot restoration verification](images/VerificandoRestauraçãoTerminal.png)
 
 ## 7. Knowledge Check
 

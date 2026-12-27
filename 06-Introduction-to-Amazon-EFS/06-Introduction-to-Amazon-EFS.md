@@ -35,7 +35,7 @@ The security group was configured with the following settings:
 
 Port TCP 2049 is used by the Network File System (NFS) protocol, allowing authorized EC2 instances to access the EFS file system.
 
-![EFS security group created](images/securitygroupCriada.png)
+![EFS security group created](images/SecuritygroupCriada.png)
 
 ## 2. Creating the Amazon EFS File System
 
@@ -52,7 +52,7 @@ A new EFS file system was created with the following configuration:
 
 Two mount targets were configured in different Availability Zones, allowing EC2 instances in the VPC to access the shared file system.
 
-![Amazon EFS file system created](images/Efscriado.png)
+![Amazon EFS file system created](images/EFSCriado.png)
 
 ## 3. Connecting to the EC2 Instance
 
@@ -96,7 +96,7 @@ sudo df -hT
 
 The output confirmed that the EFS file system was mounted using the NFSv4 protocol.
 
-![EFS utilities installation and terminal commands](images/comandoefsutils.png)
+![EFS utilities installation and terminal commands](images/Comandoefsutils.png)
 
 ## 5. Testing EFS Performance with FIO
 
